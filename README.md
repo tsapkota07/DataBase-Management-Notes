@@ -1,4 +1,4 @@
-PL/SQL Studo Notes
+PL/SQL Study Notes
 
 Basically a running brain dump for someone like me who needs to write things down (whether it be physical notes or on Keyboard) like me. These notes exist because reading alone doesn't exist (for me at least), you need to write it, re-read it and then Ask ChatGPT to quiz you based on these notes a hour before exam. 
 
